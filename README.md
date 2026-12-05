@@ -53,7 +53,11 @@
         <sub><b>DeepSeek</b></sub>
       </td>
       <td align="center" width="105">
-        <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/chatglm-color.svg" width="36" height="36" alt="GLM" /><br/>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/zai-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/zai-light.svg" />
+          <img src="./assets/zai-dark.svg" width="36" height="36" alt="GLM (Z.ai)" />
+        </picture><br/>
         <sub><b>GLM</b></sub>
       </td>
       <td align="center" width="105">
