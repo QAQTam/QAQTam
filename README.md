@@ -1,28 +1,121 @@
-# QAQ-Harness
+<!-- Animated Gradient Header -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:70a5fd,100:bf91f3&height=200&section=header&text=QAQTam&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Rust%20Native%20AI%20Agent%20%E2%80%A2%20Systems%20%26%20GUI%20Builder&descAlignY=60&descSize=18" width="100%" />
+</div>
 
-本地优先的 AI agent 工作台：**一个 Rust daemon** 承载多会话 agent 循环、canonical session、
-工具运行时、沙箱与权限；**多种客户端**（桌面 / 终端 / 浏览器 / Windows 原生壳 / 手机）
-经 **Ringing** 协议接入。
+<!-- Typing Tagline -->
+<div align="center">
+  <a href="https://github.com/QAQTam">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=70A5FD&center=true&vCenter=true&width=680&lines=Building+QAQHarness+%E2%80%94+Rust+Native+AI+Agent+Monorepo;Zero-WebView+Desktop+Apps+with+GPUI+%26+WinUI+3;MCP+Servers+%E2%80%A2+Sandboxes+%E2%80%A2+System+Tools+%E2%80%A2+HarmonyOS;22%2B+Rust+Projects+%E2%80%A2+Systems+%26+Cross-Platform+Craft" alt="Typing SVG" />
+  </a>
+</div>
 
-**从哪儿开始 →** [`QAQ-Harness`](https://github.com/QAQTam/QAQ-Harness)
-—— 门面与索引仓：哪个仓是什么、每个版本锁了哪些 commit、包在哪下载。它**不放代码**。
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=QAQTam&label=PROFILE+VIEWS&color=70a5fd&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/Focus-Rust_%26_AI_Agents-bf91f3?style=for-the-badge&logo=rust&logoColor=white" alt="Focus" />
+  <img src="https://img.shields.io/badge/Base-PR._China-1a1b27?style=for-the-badge" alt="Location" />
+</p>
 
-## 发行版两块
+---
 
-- [`qaqh-backend`](https://github.com/QAQTam/qaqh-backend) —— **权威后端**：daemon（多会话 agent 循环 / canonical session / 工具运行时 / 沙箱 / 权限）+ Ringing 服务面（Rust 2024 workspace）
-- [`qaqh-desktop-app`](https://github.com/QAQTam/qaqh-desktop-app) —— **默认桌面客户端**（Tauri 2 壳 + SolidJS 2），打包时内嵌由后端构建的 daemon 侧车
+### ⚡ About Me
 
-发布规则：**两仓同名 tag**（如 `v2.0.0-RC1`），壳包必须内嵌同 tag 构建的 daemon；
-安装包挂在前端仓的 [Release](https://github.com/QAQTam/qaqh-desktop-app/releases)。
+> Systems-oriented builder crafting **local-first AI agent runtimes**, **zero-WebView native GUIs** (GPUI / WinUI 3), **MCP infrastructure**, and **cross-platform developer tools** in **Rust**.
 
-## 其它客户端（同一个 daemon 的多种前端）
+- 🧠 **Currently Building**: [`QAQHarness`](https://github.com/QAQTam/QAQHarness) — A local-first AI agent workbench with a unified Rust core and native GPUI desktop client
+- 🔌 **AI & Sandbox Tooling**: [`local-work-mcp`](https://github.com/QAQTam/local-work-mcp) (MCP server + Code Mode sandbox), [`mutil-ai`](https://github.com/QAQTam/mutil-ai), [`wsbox`](https://github.com/QAQTam/wsbox)
+- 🖥️ **Native Apps & Systems**: [`QAQ-Bx`](https://github.com/QAQTam/QAQ-Bx) (WinUI 3 Bilibili client), [`MineHome`](https://github.com/QAQTam/MineHome) (HarmonyOS NEXT Mi Home client), [`lp-rs`](https://github.com/QAQTam/lp-rs) (Android partition tools in pure Rust)
 
-`qaqh-electron`（Electron 桌面）· `qaqh-webUI`（浏览器）· `qaqh-tui-app`（终端）·
-`qaqh-winui-app`（Windows 原生 WinUI 3，无 WebView）· `qaqh-macios`（macOS / iOS）·
-`qaqh-harmony`（鸿蒙）· `qaqh-android`（Android）· `qaqh-js-sdk`（壳无关 TypeScript SDK）
+---
 
-系统层另有 `qaq-shell`（WinPE 桌面 shell，Rust + egui）与 `qaq-pe`（恢复环境工具合集）；
-`qaqh-winui-reactor-vendor` / `qaq-winui-reactor` 是 `windows-rs` 的 vendor fork，
-**不是**客户端。
+### 🚀 Featured Projects
 
-> 本账号下还有若干与 QAQ-Harness 无关的仓库（第三方 fork 与其它项目），不在此列。
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/QAQTam/QAQHarness"><strong>🧠 QAQHarness</strong></a><br/>
+      <sub><code>Rust</code> · <code>GPUI</code> · <code>RingingV3</code></sub>
+      <p>Rust-native AI Agent Harness monorepo featuring a dual-workspace architecture (<code>core/</code> with 18 Rust crates + <code>desktop/</code> zero-WebView GPUI client), unified from 2,131+ commits across core, desktop, and TUI.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/QAQTam/local-work-mcp"><strong>🔌 local-work-mcp</strong></a><br/>
+      <sub><code>Rust</code> · <code>MCP</code> · <code>OAuth 2.1</code></sub>
+      <p>Lightweight local workspace MCP server in Rust with Streamable HTTP, OAuth 2.1 (PKCE), native Rustls HTTPS, a Code Mode sandbox, and a desktop monitor dashboard.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/QAQTam/QAQ-Bx"><strong>📺 QAQ-Bx</strong></a><br/>
+      <sub><code>Rust</code> · <code>WinUI 3</code> · <code>windows-reactor</code></sub>
+      <p>Native Windows desktop Bilibili player powered by Rust and WinUI 3 — built for speed and low memory footprint without WebView overhead.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/QAQTam/MineHome"><strong>🏠 MineHome</strong></a><br/>
+      <sub><code>HarmonyOS NEXT</code> · <code>ArkTS</code> · <code>Rust</code></sub>
+      <p>Unofficial Mi Home (Mijia) client for HarmonyOS NEXT combining an ArkTS UI, a pure-Rust core (<code>mijia-core</code>), and a Home-Control MCP server.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/QAQTam/lp-rs"><strong>📱 lp-rs</strong></a><br/>
+      <sub><code>Rust</code> · <code>Android</code> · <code>Systems</code></sub>
+      <p>Pure Rust reimplementation of Android's <code>liblp</code>, <code>libsparse</code>, and <code>partition_tools</code> (<code>lpmake</code>, <code>lpunpack</code>, <code>lpdump</code>, <code>lpadd</code>, <code>lpflash</code>).</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/QAQTam/league-link"><strong>🎮 league-link & More</strong></a><br/>
+      <sub><code>Rust</code> · <code>docs.rs</code> · <code>Game / Desktop</code></sub>
+      <p>Async Rust client for the League of Legends Client (LCU) API with a Windows C ABI DLL (published on <a href="https://docs.rs/league-link">docs.rs</a>), alongside <a href="https://github.com/QAQTam/qaqh-pets"><code>qaqh-pets</code></a> and <a href="https://github.com/QAQTam/mcbuddy"><code>mcbuddy</code></a>.</p>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary>📦 <strong>Explore the Ecosystem & Archived Predecessors</strong></summary>
+<br/>
+
+- **AI SDKs & Sandboxes**: [`mutil-ai`](https://github.com/QAQTam/mutil-ai) (provider-neutral Rust AI SDK) · [`wsbox`](https://github.com/QAQTam/wsbox) (reversible workspace ledger sandbox) · [`qaqh-js-sdk`](https://github.com/QAQTam/qaqh-js-sdk)
+- **Cross-Platform Client Explorations**: [`qaqh-winui-app`](https://github.com/QAQTam/qaqh-winui-app) (WinUI 3) · [`qaqh-android`](https://github.com/QAQTam/qaqh-android) (Compose) · [`qaqh-harmony`](https://github.com/QAQTam/qaqh-harmony) · [`qaqh-macios`](https://github.com/QAQTam/qaqh-macios) · [`qaqh-webUI`](https://github.com/QAQTam/qaqh-webUI) · [`qaqh-iced`](https://github.com/QAQTam/qaqh-iced)
+- **System Tools & Launchers**: [`qaq-shell`](https://github.com/QAQTam/qaq-shell) (WinPE desktop shell in Rust + egui) · [`Deepslate-Launcher`](https://github.com/QAQTam/Deepslate-Launcher) (Rust + Tauri Minecraft launcher) · [`buTUI`](https://github.com/QAQTam/buTUI) (Bun + TS TUI runtime)
+- **Merged into `QAQHarness`**: `qaqh-backend` · `qaqh-gpui` · `qaqh-tui-app` · `QAQ-Harness`
+
+</details>
+
+---
+
+### 🛠️ Tech Stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=rust,ts,js,kotlin,java,cs,tauri,electron,react,solidjs,linux,windows,docker,git,neovim,vscode&perline=8" alt="Tech Stack" />
+</div>
+
+---
+
+### 📊 GitHub Analytics
+
+<div align="center">
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="96%" />
+  <br/>
+  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="47%" />
+  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="47%" />
+  <br/>
+  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="47%" />
+  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" width="47%" />
+  <br/><br/>
+  <img src="https://streak-stats.demolab.com?user=QAQTam&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
+
+---
+
+### 🐍 Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/QAQTam/QAQTam/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/QAQTam/QAQTam/output/github-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/QAQTam/QAQTam/output/github-snake.svg" width="100%" />
+  </picture>
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:bf91f3,50:70a5fd,100:1a1b27&height=110&section=footer" width="100%" />
+</div>
