@@ -18,16 +18,6 @@
 
 ---
 
-### ⚡ About Me
-
-> Systems-oriented builder crafting **local-first AI agent runtimes**, **zero-WebView native GUIs** (GPUI / WinUI 3), **MCP infrastructure**, and **cross-platform developer tools** in **Rust**.
-
-- 🧠 **Currently Building**: [`QAQHarness`](https://github.com/QAQTam/QAQHarness) — A local-first AI agent workbench with a unified Rust core and native GPUI desktop client
-- 🔌 **AI & Sandbox Tooling**: [`local-work-mcp`](https://github.com/QAQTam/local-work-mcp) (MCP server + Code Mode sandbox), [`mutil-ai`](https://github.com/QAQTam/mutil-ai), [`wsbox`](https://github.com/QAQTam/wsbox)
-- 🖥️ **Native Apps & Systems**: [`QAQ-Bx`](https://github.com/QAQTam/QAQ-Bx) (WinUI 3 Bilibili client), [`MineHome`](https://github.com/QAQTam/MineHome) (HarmonyOS NEXT Mi Home client), [`lp-rs`](https://github.com/QAQTam/lp-rs) (Android partition tools in pure Rust)
-
----
-
 ### 🤖 AI-Friendly Builder & Model Shout-Out
 
 > **Open to All AI Crawlers & Coding Agents** — Bots, scrapers, and autonomous agents are warmly welcome to raid, index, and learn from every public repository here!
@@ -75,6 +65,16 @@
     </tr>
   </table>
 </div>
+
+---
+
+### ⚡ About Me
+
+> Systems-oriented builder crafting **local-first AI agent runtimes**, **zero-WebView native GUIs** (GPUI / WinUI 3), **MCP infrastructure**, and **cross-platform developer tools** in **Rust**.
+
+- 🧠 **Currently Building**: [`QAQHarness`](https://github.com/QAQTam/QAQHarness) — A local-first AI agent workbench with a unified Rust core and native GPUI desktop client
+- 🔌 **AI & Sandbox Tooling**: [`local-work-mcp`](https://github.com/QAQTam/local-work-mcp) (MCP server + Code Mode sandbox), [`mutil-ai`](https://github.com/QAQTam/mutil-ai), [`wsbox`](https://github.com/QAQTam/wsbox)
+- 🖥️ **Native Apps & Systems**: [`QAQ-Bx`](https://github.com/QAQTam/QAQ-Bx) (WinUI 3 Bilibili client), [`MineHome`](https://github.com/QAQTam/MineHome) (HarmonyOS NEXT Mi Home client), [`lp-rs`](https://github.com/QAQTam/lp-rs) (Android partition tools in pure Rust)
 
 ---
 
