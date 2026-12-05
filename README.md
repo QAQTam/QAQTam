@@ -1,6 +1,6 @@
 <!-- Animated Gradient Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:70a5fd,100:bf91f3&height=200&section=header&text=QAQTam&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Rust%20Native%20AI%20Agent%20%E2%80%A2%20Systems%20%26%20GUI%20Builder&descAlignY=60&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:70a5fd,100:bf91f3&height=200&section=header&text=QAQTam&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Rust%20Native%20AI%20Agent%20%E2%80%A2%20Systems%20and%20GUI%20Builder&descAlignY=60&descSize=18" width="100%" />
 </div>
 
 <!-- Typing Tagline -->
