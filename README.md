@@ -23,13 +23,9 @@
 > **Open to All AI Crawlers & Coding Agents** — Bots, scrapers, and autonomous agents are warmly welcome to raid, index, and learn from every public repository here!
 
 <div align="center">
-  <p><sub>Huge thanks to the AI models powering and accelerating my work<br/>(grouped into Global &amp; China rows and sorted strictly A–Z — zero model wars ✌️):</sub></p>
+  <p><sub>Huge thanks to the AI models powering and accelerating my work — honoring Google (Gemini) for pioneering the Transformer, OpenAI (GPT) for bringing LLMs to the public, alongside Claude and China's frontier builders:</sub></p>
   <table>
     <tr>
-      <td align="center" width="130">
-        <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/claude-color.svg" width="36" height="36" alt="Claude" /><br/>
-        <sub><b>Claude</b></sub>
-      </td>
       <td align="center" width="130">
         <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/gemini-color.svg" width="36" height="36" alt="Gemini" /><br/>
         <sub><b>Gemini</b></sub>
@@ -41,6 +37,10 @@
           <img src="./assets/openai-dark.svg" width="36" height="36" alt="GPT" />
         </picture><br/>
         <sub><b>GPT</b></sub>
+      </td>
+      <td align="center" width="130">
+        <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/claude-color.svg" width="36" height="36" alt="Claude" /><br/>
+        <sub><b>Claude</b></sub>
       </td>
     </tr>
   </table>
@@ -59,12 +59,12 @@
         <sub><b>GLM</b></sub>
       </td>
       <td align="center" width="130">
-        <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/minimax-color.svg" width="36" height="36" alt="MiniMax" /><br/>
-        <sub><b>MiniMax</b></sub>
-      </td>
-      <td align="center" width="130">
         <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/qwen-color.svg" width="36" height="36" alt="Qwen" /><br/>
         <sub><b>Qwen</b></sub>
+      </td>
+      <td align="center" width="130">
+        <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/minimax-color.svg" width="36" height="36" alt="MiniMax" /><br/>
+        <sub><b>MiniMax</b></sub>
       </td>
     </tr>
   </table>
