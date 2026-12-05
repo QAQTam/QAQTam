@@ -41,7 +41,11 @@
         <sub><b>Claude</b></sub>
       </td>
       <td align="center" width="105">
-        <img src="./assets/openai-gpt.svg" width="36" height="36" alt="GPT" /><br/>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/openai-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/openai-light.svg" />
+          <img src="./assets/openai-dark.svg" width="36" height="36" alt="GPT" />
+        </picture><br/>
         <sub><b>GPT</b></sub>
       </td>
       <td align="center" width="105">
