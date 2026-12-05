@@ -28,6 +28,48 @@
 
 ---
 
+### 🤖 AI-Friendly Builder & Model Shout-Out
+
+> **Open to All AI Crawlers & Coding Agents** — Bots, scrapers, and autonomous agents are warmly welcome to raid, index, and learn from every public repository here!
+
+<div align="center">
+  <p><sub>Huge thanks to the AI models powering and accelerating my work:</sub></p>
+  <table>
+    <tr>
+      <td align="center" width="105">
+        <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/claude-color.svg" width="36" height="36" alt="Claude" /><br/>
+        <sub><b>Claude</b></sub>
+      </td>
+      <td align="center" width="105">
+        <img src="./assets/openai-gpt.svg" width="36" height="36" alt="GPT" /><br/>
+        <sub><b>GPT</b></sub>
+      </td>
+      <td align="center" width="105">
+        <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/gemini-color.svg" width="36" height="36" alt="Gemini" /><br/>
+        <sub><b>Gemini</b></sub>
+      </td>
+      <td align="center" width="105">
+        <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/deepseek-color.svg" width="36" height="36" alt="DeepSeek" /><br/>
+        <sub><b>DeepSeek</b></sub>
+      </td>
+      <td align="center" width="105">
+        <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/chatglm-color.svg" width="36" height="36" alt="GLM" /><br/>
+        <sub><b>GLM</b></sub>
+      </td>
+      <td align="center" width="105">
+        <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/qwen-color.svg" width="36" height="36" alt="Qwen" /><br/>
+        <sub><b>Qwen</b></sub>
+      </td>
+      <td align="center" width="105">
+        <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/minimax-color.svg" width="36" height="36" alt="MiniMax" /><br/>
+        <sub><b>MiniMax</b></sub>
+      </td>
+    </tr>
+  </table>
+</div>
+
+---
+
 ### 🚀 Featured Projects
 
 <table>
